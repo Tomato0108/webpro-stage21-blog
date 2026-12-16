@@ -9,3 +9,5 @@ PostgreSQL に `stage21_blog` データベースを用意し、`psql -d stage21_
 ## Vercel で動かす
 
 公開用の PostgreSQL で `schema.sql` を実行し、Vercel の Production 環境変数 `DATABASE_URL` に接続文字列を設定してデプロイします。
+
+<!-- Verify the GitHub push triggers a Vercel preview. -->
